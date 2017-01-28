@@ -1,21 +1,21 @@
-Zac - Chief Architect 
+Zac Lohner - Chief Architect 
 
-Elizabeth - Front-End Co-Project Manager, QA, Developer 
+Elizabeth Wallace - Front-End Co-Project Manager, QA, Developer 
 
-Gavin - Back-End Co-Project Manager, QA, Developer 
+Gavin Nitta - Back-End Co-Project Manager, QA, Developer 
 
-Tanner - Front-End Designer, Developer 
+Tanner Mitchell - Front-End Designer, Developer 
 
-Jake - Back-End Designer, Developer
+Jake Anderson - Back-End Designer, Developer
 
-Alex - Tools Expert (libGDX), Graphics 
+Alex Morris - Tools Expert (libGDX), Graphics 
 
-Dallas - Developer, Graphics, Music 
+Dallas Bitter - Developer, Graphics, Music 
 
-Andrew - Developer, Music 
+Andrew King - Developer, Music 
 
-Kent - Developer 
+Kent Coble - Developer 
 
-Developers will two teams, one for Front-End (UI, game mechanics, etc.) and one for Back-End (Serverside, Random generation mechanics, etc.). We will be assigning these roles as project structure and load become more clear in the next couple of weeks.
+Developers will two teams, one for Front-End (UI, game mechanics, etc.) and one for Back-End (Serverside, Random generation mechanics, etc.). We will be assigning these roles as project structure and division of labor becomes more clear in the next couple of weeks.
 
 
