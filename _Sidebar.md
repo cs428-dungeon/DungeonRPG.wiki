@@ -1,5 +1,5 @@
-# [Home](https://github.com/zlohner/DungeonRPG/wiki)
+### [Home](https://github.com/zlohner/DungeonRPG/wiki)
 
-# [Organization Chart](https://github.com/zlohner/DungeonRPG/wiki/Organization-Chart)
+### [Organization Chart](https://github.com/zlohner/DungeonRPG/wiki/Organization-Chart)
 
-# [Notes](https://github.com/zlohner/DungeonRPG/wiki/Notes)
+### [Notes](https://github.com/zlohner/DungeonRPG/wiki/Notes)
