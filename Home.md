@@ -1,15 +1,15 @@
-# Dungeon RPG
+## Dungeon RPG
 
 ![](https://s26.postimg.org/spr87cezt/red.png)
 
-# Team Members
+## Team Members
 
 Zac Lohner, Elizabeth Wallace, Gavin Nitta, Alex Morris, Andrew King, Tanner Mitchell, Kent Coble, Dallas Bitter, Jake Anderson
 
-# Concept
+## Concept
 
 Our team will be building a single player randomly-generated dungeon exploration RPG for desktop computers. We will use the open source game development platform [libGDX](https://libgdx.badlogicgames.com/).
 
-# Deliverables
+## Deliverables
 
-[Organization Chart](https://github.com/zlohner/DungeonRPG/wiki/Organization-Chart)
+* [Organization Chart](https://github.com/zlohner/DungeonRPG/wiki/Organization-Chart)
