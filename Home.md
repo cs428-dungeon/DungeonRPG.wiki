@@ -4,15 +4,7 @@
 
 # Team Members
 
-Zac - Chief Architect
-Elizabeth - Co-Project Manager, QA, Developer
-Gavin - Co-Project Manager, QA, Developer
-Alex - Tools Expert (libGDX), Graphics
-Andrew - Developer, Music
-Tanner - Designer, Developer
-Kent - Developer
-Dallas - Developer, Graphics, Music
-Jake - Designer, Developer
+Zac Lohner, Elizabeth Wallace, Gavin Nitta, Alex Morris, Andrew King, Tanner Mitchell, Kent Coble, Dallas Bitter, Jake Anderson
 
 # Concept
 
