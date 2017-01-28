@@ -7,3 +7,7 @@
 * Get familiar with LibGDX
 * Get Intellij, LibGDX set up on your computer
 * Be ready on Monday to pull our project and get started!
+
+##Other things we need to get done
+* Determine our process of code flow
+    * Merge Requests with approvals
