@@ -43,6 +43,7 @@ MVP (Minimum Viable Product)
 	* Player
 		* Stats
 			* Level
+			* Experience
 			* Health
 			* Movement Speed
 			* Attack Speed
@@ -50,13 +51,21 @@ MVP (Minimum Viable Product)
 			* Armor
 			* Luck
 		* Hourglass
-			* "Timer" that decreases on action
+			* Timer
+				* Decreases on action - movement, attack, etc.
 		* Inventory
 			* Items
-				* Recovery ("Hearts")
-				* Keys
-				* Sand (Hourglass)
-				* Stat Boosts
+				* Consumable
+					* Experience
+					* Recovery ("Hearts")
+					* Sand (Hourglass)
+					* Stat Boosts (Orbs)
+					* Keys
+				* Static
+					* Equipment
+			* Inventory Menu
+				* Equip Items
+				* Use Consumables
 		* Movement
 			* Smooth (not gridlike)
 		* Collisions
@@ -66,18 +75,21 @@ MVP (Minimum Viable Product)
 			* Ranged
 			* Melee
 	* Enemies
-		* Scarabs
-			* AI
-				* Random
-		* Mummies
-			* AI
-				* Following (A*?)
-				* Fleeing (with reward)
-				* Mirroring Player
-		* Dart Traps
-			* AI
-				* Static (unidirectional)
-				* Targeted
+		* Stats
+		* Types of Enemies
+			* Scarabs
+				* AI
+					* Random
+			* Mummies
+				* AI
+					* Following (A*?)
+					* Fleeing (with reward)
+					* Mirroring Player
+			* Dart Traps
+				* AI
+					* Static (unidirectional)
+					* Targeted
+		* Random Item Drops (Consumables)
 
 * **Creative**
 	* Art/Sprites
