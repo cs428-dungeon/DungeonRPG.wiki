@@ -1,6 +1,6 @@
 MVP (Minimum Viable Product)
 
-* **User Interface**
+**User Interface**
 	* Main Menu
 		* Display Game Title
 		* Start Game Button
@@ -25,7 +25,7 @@ MVP (Minimum Viable Product)
 		* Inventory Window
 		* Overworld Map
 
-* **Game Logic**
+**Game Logic**
 	* Environment
 		* Randomly generate map layout (Simple Version)
 			* N X N grid of connected tiles (constant or increases on deeper levels?)
@@ -91,7 +91,7 @@ MVP (Minimum Viable Product)
 					* Targeted
 		* Random Item Drops (Consumables)
 
-* **Creative**
+**Creative**
 	* Art/Sprites
 		* Player
 			* Movement
