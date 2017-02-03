@@ -30,7 +30,7 @@
 		* Randomly generate map layout (Simple Version)
 			* N X N grid of connected tiles (constant or increases on deeper levels?)
 			* Predefined "Tiles"
-				* NESE Exits
+				* NESW Exits
 				* "Arenas"
 					* Enemies
 					* Rewards
