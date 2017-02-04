@@ -2,6 +2,8 @@
 
 We will implement an Egyptian-themed exploration RPG. The player will explore a randomly-generated infinitely-expanding dungeon on 9 progressively more difficult levels. The player will need to balance exploration with limited resources, mainly "Sand", which decreases as the player takes actions. The session time for a typical run is anticipated to be approximately 20 - 60 minutes, with each run being unique (no saved state to disk).
 
+**Requirements**
+
 * **User Interface**
 	* Main Menu
 		* Display Game Title
