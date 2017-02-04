@@ -28,6 +28,7 @@ We will implement an Egyptian-themed exploration RPG. The player will explore a 
 	* In-Game Menus
 		* Inventory Window
 		* Overworld Map
+		* Pause Menu
 
 * **Game Logic**
 	* Environment
