@@ -1,5 +1,7 @@
 **MVP (Minimum Viable Product)**
 
+We will implement an Egyptian-themed exploration RPG. The player will explore a randomly-generated infinitely-expanding dungeon on 9 progressively more difficult levels. The player will need to balance exploration with limited resources, mainly "Sand", which decreases as the player takes actions. The session time for a typical run is anticipated to be approximately 20 - 60 minutes, with each run being unique (no saved state to disk).
+
 * **User Interface**
 	* Main Menu
 		* Display Game Title
@@ -29,14 +31,14 @@
 	* Environment
 		* Randomly generated map layout
 			* Predefined "Rooms"
-				* NESW Exits
+				* Varied Sizes & # of Exits (always at least 1)
 				* "Arenas"
 					* Enemies
 					* Rewards (Orbs)
 					* Enemies and Reward strength determined by "Level" attribute
 				* Enemies and Reward strength determined by "Level" attribute
 			* Surrouding rooms within a certain distance from the player are randomly selected, populated, and loaded in the background
-			* Each "Level" extends infinitely in all directions
+			* Each "Level" extends "infinitely"
 			* Exit to next level within a certain range (min, max distance) from the origin
 			* "Skip" exits to higher floors may appear also (Speedrunning)
 			* Chances to find good items decrease as the player moves away from the origin (especially sand)
