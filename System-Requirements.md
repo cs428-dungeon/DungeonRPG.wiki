@@ -27,15 +27,19 @@
 
 * **Game Logic**
 	* Environment
-		* Randomly generate map layout (Simple Version)
-			* N X N grid of connected tiles (constant or increases on deeper levels?)
-			* Predefined "Tiles"
+		* Randomly generated map layout
+			* Predefined "Rooms"
 				* NESW Exits
 				* "Arenas"
 					* Enemies
-					* Rewards
+					* Rewards (Orbs)
 					* Enemies and Reward strength determined by "Level" attribute
 				* Enemies and Reward strength determined by "Level" attribute
+			* Surrouding rooms within a certain distance from the player are randomly selected, populated, and loaded in the background
+			* Each "Level" extends infinitely in all directions
+			* Exit to next level within a certain range (min, max distance) from the origin
+			* "Skip" exits to higher floors may appear also (Speedrunning)
+			* Chances to find good items decrease as the player moves away from the origin (especially sand)
 		* "Wall" objects (No damage but player can't move through)
 		* "Spike" objects (Environment objects that harm the player)
 		* Doors
