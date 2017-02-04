@@ -1,21 +1,5 @@
-Zac Lohner - Chief Architect 
+![Org Chart](https://www.lucidchart.com/publicSegments/view/98a00a37-da8f-44c7-88fd-9df870e77056/image.png)
 
-Elizabeth Wallace - Front-End Co-Project Manager, QA, Developer 
-
-Gavin Nitta - Back-End Co-Project Manager, QA, Developer 
-
-Tanner Mitchell - Front-End Designer, Developer 
-
-Jake Anderson - Back-End Designer, Developer
-
-Alex Morris - Tools Expert (libGDX), Graphics 
-
-Dallas Bitter - Developer, Graphics, Music 
-
-Andrew King - Developer, Music 
-
-Kent Coble - Developer 
-
-Developers will two teams, one for Front-End (UI, game mechanics, etc.) and one for Back-End (Serverside, Random generation mechanics, etc.). We will be assigning these roles as project structure and division of labor becomes more clear in the next couple of weeks.
+Developers will be in two teams, one for Front-End (UI, game mechanics, etc.) and one for Back-End (Serverside, Random generation mechanics, etc.). We will be assigning these roles as project structure and division of labor becomes more clear in the next couple of weeks.
 
 
