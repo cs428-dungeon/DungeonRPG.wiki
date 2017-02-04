@@ -1,3 +1,3 @@
-![Org Chart](https://www.lucidchart.com/publicSegments/view/98a00a37-da8f-44c7-88fd-9df870e77056/image.png)
+![Org Chart](https://www.lucidchart.com/publicSegments/view/16151f81-f8d9-4d2c-8a46-96c4d80b0ade/image.png)
 
 
