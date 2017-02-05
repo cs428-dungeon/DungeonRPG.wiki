@@ -1,6 +1,6 @@
 **MVP (Minimum Viable Product)**
 
-We will implement an Egyptian-themed exploration RPG. The player will explore a randomly-generated infinitely-expanding dungeon on 9 progressively more difficult levels. The player will need to balance exploration with limited resources, mainly "Sand", which decreases as the player takes actions. The session time for a typical run is anticipated to be approximately 20 - 60 minutes, with each run being unique (no saved state to disk).
+We will implement an Egyptian-themed exploration RPG. The player will explore a randomly-generated infinitely-expanding dungeon on 9 progressively more difficult levels. The player will need to balance exploration with limited resources, mainly "Sand", which decreases as the player takes actions. The session time for a typical run is anticipated to be approximately 20 - 60 minutes, with each run being unique (no saved state to disk). The game ends in a loss either when the player dies or when the sand in the hourglass runs out. The game ends in a victory when the player reaches level 9 and defeats the "final arena."
 
 **Requirements**
 
