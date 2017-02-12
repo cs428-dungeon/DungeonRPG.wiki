@@ -12,6 +12,6 @@ Our team will be building a single player randomly-generated dungeon exploration
 
 ## Deliverables
 
-* [Organization Chart](https://github.com/zlohner/DungeonRPG/wiki/Organization-Chart)
-* [System Requirements](https://github.com/zlohner/DungeonRPG/wiki/System-Requirements)
-* [PERT Chart](https://github.com/zlohner/DungeonRPG/wiki/Pert-Chart)
+* [Organization Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Organization-Chart)
+* [System Requirements](https://github.com/cs428-dungeon/DungeonRPG/wiki/System-Requirements)
+* [Pert Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Pert-Chart)
