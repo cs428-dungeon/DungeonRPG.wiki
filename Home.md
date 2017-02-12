@@ -14,3 +14,4 @@ Our team will be building a single player randomly-generated dungeon exploration
 
 * [Organization Chart](https://github.com/zlohner/DungeonRPG/wiki/Organization-Chart)
 * [System Requirements](https://github.com/zlohner/DungeonRPG/wiki/System-Requirements)
+* [PERT Chart](https://github.com/zlohner/DungeonRPG/wiki/Pert-Chart)
