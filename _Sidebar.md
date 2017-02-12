@@ -7,5 +7,6 @@
 **[System Requirements](https://github.com/cs428-dungeon/DungeonRPG/wiki/System-Requirements)**
 
 **[Pert Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Pert-Chart)**
+**[Gantt Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Gantt-Chart)**
 
 **[Notes](https://github.com/cs428-dungeon/DungeonRPG/wiki/Notes)**
