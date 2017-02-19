@@ -44,8 +44,14 @@ Because several objects can be interacting with each other at any point in the g
 
 ### GameFlowManager
 
-Everything that has been described so far is in relation to a single Room. The GameFlowManager stores a map of several rooms, and handles transitions between rooms (deactivating the Physics World in the room that was just left and activating it in the room just entered).
+Everything that has been described so far is in relation to a single Room. The GameFlowManager stores a map of several rooms, and handles transitions between rooms (deactivating the Physics World in the room that was just left and activating it in the room just entered). I will reference the above diagram for further information.
 
-## Additional Information
+### Randomization
+
+Because several elements of the game require randomization, we will implement a static randomization subsystem which can be accessed wherever it is needed. There are two types of randomization needed: choosing probabilistically when certain rooms/enemies/items will be generated, and choosing which room/enemy/item to generate. The randomization system will use a predefined set of elements and choose from them based on a probability table and game metadata. I will reference the above diagram for further information.
+
+### Additional Information
+
+Example PlayScreen:
 
 [![PlayScreen.png](https://s26.postimg.org/u6l5vznxl/Play_Screen.png)](https://postimg.org/image/h2fljavvp/)
