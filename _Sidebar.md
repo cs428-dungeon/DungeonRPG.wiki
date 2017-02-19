@@ -2,7 +2,7 @@
 
 **[Organization Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Organization-Chart)**
 
-**[Design Document](https://github.com/cs428-dungeon/DungeonRPG/wiki/Design-Document)**
+**[Creative Design Document](https://github.com/cs428-dungeon/DungeonRPG/wiki/Design-Document)**
 
 **[System Requirements](https://github.com/cs428-dungeon/DungeonRPG/wiki/System-Requirements)**
 
