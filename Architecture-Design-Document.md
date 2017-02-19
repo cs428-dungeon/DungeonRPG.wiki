@@ -48,4 +48,4 @@ Everything that has been described so far is in relation to a single Room. The G
 
 ## Additional Information
 
-[PlayScreen in action](https://postimg.org/image/h2fljavvp/)
+![PlayScreen in action](https://postimg.org/image/h2fljavvp/)
