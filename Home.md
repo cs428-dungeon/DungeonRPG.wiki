@@ -1,6 +1,6 @@
 ## Dungeon RPG
 
-![PlayScreen in action](https://postimg.org/image/h2fljavvp/)
+[![PlayScreen.png](https://s26.postimg.org/u6l5vznxl/Play_Screen.png)](https://postimg.org/image/h2fljavvp/)
 
 ## Team Members
 
