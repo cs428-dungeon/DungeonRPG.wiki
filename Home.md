@@ -17,3 +17,4 @@ Our team will be building a single player randomly-generated dungeon exploration
 * [Pert Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Pert-Chart)
 * [Gantt Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Gantt-Chart)
 * [Architecture Design Document](https://github.com/cs428-dungeon/DungeonRPG/wiki/Architecture-Design-Document)
+* [Test Plan and Specification](https://github.com/cs428-dungeon/DungeonRPG/wiki/Test-Plan-and-Specification)
