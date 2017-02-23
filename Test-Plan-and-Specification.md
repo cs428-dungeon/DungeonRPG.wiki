@@ -40,6 +40,8 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
 
 ### Sound
 
+Add your categories for testing
+
 ## System Testing
 
 ### World Generation
@@ -49,6 +51,8 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
 ### Obstacles
 
 ### Sound
+
+Add your categories for testing
 
 ## User Acceptance Testing
 
