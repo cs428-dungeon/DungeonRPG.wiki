@@ -27,7 +27,8 @@ Unit tests will be run before every commit, then merged into the development bra
 ## System Requirements
 
 We will support Windows 7, Windows 10, OS X, and macOS Sierra. 
-Minimum specs: 
+
+Minimum hardware requirements: 
 * Nvidia GTX Titan X Pascal or equivalent
 * Intel 7th Gen Intel Core Desktop Processor i7-7700K or equivalent
 * 64GB DDR5
