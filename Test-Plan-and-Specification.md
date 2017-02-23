@@ -32,7 +32,7 @@ Minimum hardware requirements:
 * Nvidia GTX Titan X Pascal or equivalent
 * Intel 7th Gen Intel Core Desktop Processor i7-7700K or equivalent
 * 64GB DDR5
-* 2 TB Storage
+* 2TB SSD Storage
 
 ## Test Schedule
 
