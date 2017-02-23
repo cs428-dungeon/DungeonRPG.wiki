@@ -1,4 +1,4 @@
-### Test Plan
+# Test Plan
 
 Our dungeon RPG, known as Tomb of Hauhet, will feature many objects that occupy the world and interact with each other. Because of that, it is essential that we perform unit tests and integration tests to make sure that our game is cohesive.
 
@@ -8,9 +8,9 @@ Our dungeon RPG, known as Tomb of Hauhet, will feature many objects that occupy 
 
 ## Testing Strategy
 
-# Unit & Integration Testing
+### Unit & Integration Testing
 
-# System Testing
+### System Testing
 
 ## System Requirements
 
@@ -28,28 +28,28 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
 
 ## Risks
 
-### Test Specification
+# Test Specification
 
 ## Unit & Integration Testing
 
-# World Generation
+### World Generation
 
-# Enemies
+### Enemies
 
-# Obstacles
+### Obstacles
 
-# Sound
+### Sound
 
 ## System Testing
 
-# World Generation
+### World Generation
 
-# Enemies
+### Enemies
 
-# Obstacles
+### Obstacles
 
-# Sound
+### Sound
 
 ## User Acceptance Testing
 
-# User Experience
+### User Experience
