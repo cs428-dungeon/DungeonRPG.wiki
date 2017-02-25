@@ -1,4 +1,4 @@
-[What I copied](https://docs.google.com/document/d/1itChNM917j-M90CUxUPllXPmNfyBbZd2Fg4eJs1osHQ/edit#heading=h.kjf2189ereed)
+[What I copied.](https://docs.google.com/document/d/1itChNM917j-M90CUxUPllXPmNfyBbZd2Fg4eJs1osHQ/edit#heading=h.kjf2189ereed) Look at it if you want to know what each of the categories mean.
 
 # Test Plan
 
