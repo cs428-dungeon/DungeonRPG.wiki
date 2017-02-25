@@ -56,12 +56,16 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
 
 ### Enemies
 1. Random Enemy Creation 
+      a)For each enemy class randomize its movement and attack and make sure nothing is null.  
 
-      a)For each enemy class randomize its movement and attack and make sure nothing is null.
-      b)ensure the enemy exists in the physics world after creation.
-      c)verify enemies are spawning only on the map's enemy spawn locations.
-      d)Test the enemies scaling function.
-      e)Verify the enemy can take damage and is removed from the physics world upon death.
+      b)ensure the enemy exists in the physics world after creation.  
+
+      c)verify enemies are spawning only on the map's enemy spawn locations.  
+
+      d)Test the enemies scaling function.  
+
+      e)Verify the enemy can take damage and is removed from the physics world upon death.  
+
 2. MovementAI
       a)For each movementAI created, verify it can be used by an enemy.
       b)Verify the enemy body's velocity is changing as desired.
