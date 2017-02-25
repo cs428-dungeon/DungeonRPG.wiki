@@ -44,7 +44,7 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
 
 ## Risks
 
-Potential bugs could cause a slip in our date of the minimum viable product by the end of the semester. 
+Serious, unexpected bugs could cause a slip in our completion date of the minimum viable product by the end of the semester. 
 
 # Test Specification
 
@@ -76,10 +76,20 @@ Potential bugs could cause a slip in our date of the minimum viable product by t
 5. EnemyWeapon  
       a)Verify a weapon can be equipped by an enemy.  
       b)Test the scaling function of the Weapon.  
-6.Death events  
+6. Death events  
       a)Verify on an enemy Death that experience is passed to the player class.  
       b)Verify on an enemy Death that an item can be placed into the physics world as a loot drop.  
       c)Verify any on death attacks or animations take place on the removal of an Enemy from the physics world.  
+
+### Tile Design
+
+1. All tiles work as intended.
+      a)Verify that enemies only spawn where their models fit.
+      b)Verify that obstacle and enemy combinations don't create situations where the player can't progress or must take damage from any possible entryway.
+      
+2. Tiles follow a consistent visual style.
+      a)Verify that background sprites follow a consistent pattern when they are used to create visual clarity and neatness.
+
 
 ### Sound
 
