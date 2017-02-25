@@ -57,35 +57,31 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
 ### Enemies
 1. Random Enemy Creation  
       a)For each enemy class randomize its movement and attack and make sure nothing is null.  
-
       b)ensure the enemy exists in the physics world after creation.  
-
       c)verify enemies are spawning only on the map's enemy spawn locations.  
-
       d)Test the enemies scaling function.  
-
       e)Verify the enemy can take damage and is removed from the physics world upon death.  
 
-2. MovementAI
-      a)For each movementAI created, verify it can be used by an enemy.
-      b)Verify the enemy body's velocity is changing as desired.
-      c)Test the scaling function of the MovementAI.
-3. AttackAI
-      a)For each AttackAI created, verify it can be used by an enemy
-      b)Verify the attack method of the AI to make sure it is firing correctly.
-      c)Test the scaling function of the AttackAI.
-4. EnemyAttack
-      a)Verify the attack can be used by an enemy.
-      b)Verify the attack is in the physics world once fired.
-      c)Ensure the attack does damage to the player and is flagged for destruction.
-      d)Verify the attack is removed from the physics world on deletion. 
-5. EnemyWeapon
-      a)Verify a weapon can be equipped by an enemy.
-      b)Test the scaling function of the Weapon.
-6.Death events
-      a)Verify on an enemy Death that experience is passed to the player class.
-      b)Verify on an enemy Death that an item can be placed into the physics world as a loot drop.
-      c)Verify any on death attacks or animations take place on the removal of an Enemy from the physics world.
+2. MovementAI  
+      a)For each movementAI created, verify it can be used by an enemy.  
+      b)Verify the enemy body's velocity is changing as desired.  
+      c)Test the scaling function of the MovementAI.  
+3. AttackAI  
+      a)For each AttackAI created, verify it can be used by an enemy.  
+      b)Verify the attack method of the AI to make sure it is firing correctly.  
+      c)Test the scaling function of the AttackAI.  
+4. EnemyAttack  
+      a)Verify the attack can be used by an enemy.  
+      b)Verify the attack is in the physics world once fired.  
+      c)Ensure the attack does damage to the player and is flagged for destruction.  
+      d)Verify the attack is removed from the physics world on deletion.   
+5. EnemyWeapon  
+      a)Verify a weapon can be equipped by an enemy.  
+      b)Test the scaling function of the Weapon.  
+6.Death events  
+      a)Verify on an enemy Death that experience is passed to the player class.  
+      b)Verify on an enemy Death that an item can be placed into the physics world as a loot drop.  
+      c)Verify any on death attacks or animations take place on the removal of an Enemy from the physics world.  
 
 ### Obstacles
 
@@ -98,12 +94,12 @@ Add your categories for testing
 ### World Generation
 
 ### Enemies
-1.Enemy Spawning on various maps
-      a)Ensure that enemies can be spawned in the world on multiple levels of a map.
-      b)Make sure that Enemies scale correctly to the level of the map.
-      c)Make sure that Enemy state is static per room throughout the entire game.
-2.Arena's
-      a)Verify enemies spawn correctly into arena and after the last enemy in the arena is destroyed an orb is spawned.
+1.Enemy Spawning on various maps  
+      a)Ensure that enemies can be spawned in the world on multiple levels of a map.  
+      b)Make sure that Enemies scale correctly to the level of the map.  
+      c)Make sure that Enemy state is static per room throughout the entire game.  
+2.Arena's  
+      a)Verify enemies spawn correctly into arena and after the last enemy in the arena is destroyed an orb is spawned.  
 
 ### Obstacles
 
