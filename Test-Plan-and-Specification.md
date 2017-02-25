@@ -84,12 +84,11 @@ Serious, unexpected bugs could cause a slip in our completion date of the minimu
 ### Tile Design
 
 1. All tiles work as intended. 
-* Verify that enemies only spawn where their models fit.
-* Verify that obstacle and enemy combinations don't create situations where the player can't progress or must take damage from any possible entryway.
+    a)Verify that enemies only spawn where their models fit.
+    b)Verify that obstacle and enemy combinations don't create situations where the player can't progress or must take damage from any possible entryway.
       
 2. Tiles follow a consistent visual style.
-* Verify that background sprites follow a consistent pattern when they are used to create visual clarity and neatness.
-
+    a)Verify that background sprites follow a consistent pattern when they are used to create visual clarity and neatness.
 
 ### Sound
 
