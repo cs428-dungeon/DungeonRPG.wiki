@@ -2,7 +2,7 @@
 
 # Test Plan
 
-Our dungeon RPG, known as Tomb of Hauhet, will feature many objects that occupy the world and interact with each other. Because of that, it is essential that we perform unit tests and integration tests to make sure that our game is cohesive.
+Our dungeon RPG, called Tomb of Hauhet, will feature many objects that occupy the world and interact with each other. Because of that, it is essential that we perform unit tests and integration tests to make sure that our game is cohesive.
 
 ## Objectives
 
@@ -26,6 +26,8 @@ Unit tests will be run before every commit, then merged into the development bra
 
 ### System Testing
 
+Our team must ensure that the limited amount of permanent progression that we have planned is being properly saved and called at appropriate times.
+
 ## System Requirements
 
 We will support Windows 7, Windows 10, OS X, and macOS Sierra. 
@@ -36,17 +38,13 @@ Minimum hardware requirements:
 * 64GB DDR5
 * 2TB SSD Storage
 
-## Test Schedule
-
 ## Control Procedure
 
 All bugs and changes will be taken care of on GitHub. Changes must be approved before they are merged with our master branch.
 
-## Features to be tested
-
-## Features that wont be tested
-
 ## Risks
+
+Potential bugs could cause a slip in our date of the minimum viable product by the end of the semester. 
 
 # Test Specification
 
@@ -83,8 +81,6 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
       b)Verify on an enemy Death that an item can be placed into the physics world as a loot drop.  
       c)Verify any on death attacks or animations take place on the removal of an Enemy from the physics world.  
 
-### Obstacles
-
 ### Sound
 
 Add your categories for testing
@@ -101,8 +97,6 @@ Add your categories for testing
 2.Arena's  
       a)Verify enemies spawn correctly into arena and after the last enemy in the arena is destroyed an orb is spawned.  
 
-### Obstacles
-
 ### Sound
 
 Add your categories for testing
@@ -110,3 +104,4 @@ Add your categories for testing
 ## User Acceptance Testing
 
 ### User Experience
+Developers and beta users will test the product together. Developers will play the game to determine proper functionality and to test edge cases. Beta users will use the product and give feedback for the developers on ToH's gameplay, art, and ease of use.
