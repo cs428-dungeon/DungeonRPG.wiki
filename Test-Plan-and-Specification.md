@@ -55,7 +55,7 @@ All bugs and changes will be taken care of on GitHub. Changes must be approved b
 ### World Generation
 
 ### Enemies
-1. Random Enemy Creation 
+1. Random Enemy Creation  
       a)For each enemy class randomize its movement and attack and make sure nothing is null.  
 
       b)ensure the enemy exists in the physics world after creation.  
