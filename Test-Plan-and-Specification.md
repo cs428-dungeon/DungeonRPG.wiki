@@ -81,7 +81,7 @@ Serious, unexpected bugs could cause a slip in our completion date of the minimu
       b)Verify on an enemy Death that an item can be placed into the physics world as a loot drop.  
       c)Verify any on death attacks or animations take place on the removal of an Enemy from the physics world.  
 
-### Tile Design
+### Tile Design and Graphics
 
 1. All tiles work as intended. 
     a)Verify that enemies only spawn where their models fit.
@@ -89,6 +89,11 @@ Serious, unexpected bugs could cause a slip in our completion date of the minimu
       
 2. Tiles follow a consistent visual style.
     a)Verify that background sprites follow a consistent pattern to create visual clarity and neatness.
+
+3. Animations work well.
+    a)Animation Manager smoothly switches between animations
+    b)Visual style is consistent
+    c)Verify that there are no depth problems (things being drawn on top of each other that shouldn't be).
 
 ### Sound
 
