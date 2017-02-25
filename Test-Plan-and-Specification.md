@@ -2,7 +2,7 @@
 
 # Test Plan
 
-Our dungeon RPG, called Tomb of Hauhet, will feature many objects that occupy the world and interact with each other. Because of that, it is essential that we perform unit tests and integration tests to make sure that our game is cohesive.
+Our dungeon RPG, called Tomb of Hauhet (or ToH), will feature many objects that occupy the world and interact with each other. Because of that, it is essential that we perform unit tests and integration tests to make sure that our game is cohesive.
 
 ## Objectives
 
