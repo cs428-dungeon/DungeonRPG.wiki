@@ -52,6 +52,17 @@ Serious, unexpected bugs could cause a slip in our completion date of the minimu
 
 ### World Generation
 
+1. Room Creation
+      a)Ensure rooms created randomly from predefined templates
+      b)Ensure generated rooms, consumables, and enemies follow an acceptable distribution based on their parameters
+
+2. Game Flow
+      a)Ensure physics entities from a room are removed from the engine when leaving that room
+      b)Ensure physics entities in new rooms are loaded correctly into the physics world
+      c)Ensure that a single player entity transitions between rooms and is added and removed from physics worlds as necessary
+      d)Ensure that the world is managed such that rooms surrounding the player are pre-loaded
+      e)Ensure that previously visited rooms are stored correctly and can be reloaded on reentry
+
 ### Enemies
 1. Random Enemy Creation  
       a)For each enemy class randomize its movement and attack and make sure nothing is null.  
