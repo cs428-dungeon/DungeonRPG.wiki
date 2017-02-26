@@ -13,3 +13,5 @@
 **[Gantt Chart](https://github.com/cs428-dungeon/DungeonRPG/wiki/Gantt-Chart)**
 
 **[Notes](https://github.com/cs428-dungeon/DungeonRPG/wiki/Notes)**
+
+**[Test Plan and Specification](https://github.com/cs428-dungeon/DungeonRPG/wiki/Test-Plan-and-Specification)**
