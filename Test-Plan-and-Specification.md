@@ -108,7 +108,8 @@ Serious, unexpected bugs could cause a slip in our completion date of the minimu
 
 ### Sound
 
-Add your categories for testing
+1. For each sound effect make sure that it sounds as intended when played in game.
+2. For each song make sure that it sounds as intended when played in game.
 
 ## System Testing
 
