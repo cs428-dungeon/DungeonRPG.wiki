@@ -94,16 +94,16 @@ Serious, unexpected bugs could cause a slip in our completion date of the minimu
 ### Tile Design and Graphics
 
 1. All tiles work as intended.  
-      a)Verify that enemies only spawn where their models fit.
-      b)Verify that obstacle and enemy combinations don't create situations where the player can't progress or must take damage from any possible entryway.
+      a)Verify that enemies only spawn where their models fit.  
+      b)Verify that obstacle and enemy combinations don't create situations where the player can't progress or must take damage from any possible entryway.  
       
 2. Tiles follow a consistent visual style.  
-      a)Verify that background sprites follow a consistent pattern to create visual clarity and neatness.
+      a)Verify that background sprites follow a consistent pattern to create visual clarity and neatness.  
 
 3. Animations work well.  
-      a)Animation Manager smoothly switches between animations
-      b)Visual style is consistent
-      c)Verify that there are no depth problems (things being drawn on top of each other that shouldn't be).
+      a)Animation Manager smoothly switches between animations  
+      b)Visual style is consistent  
+      c)Verify that there are no depth problems (things being drawn on top of each other that shouldn't be).  
 
 ### Sound
 
