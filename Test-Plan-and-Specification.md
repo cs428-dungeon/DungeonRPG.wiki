@@ -62,6 +62,31 @@ Serious, unexpected bugs could cause a slip in our completion date of the minimu
       d)Ensure that the world is managed such that rooms surrounding the player are pre-loaded  
       e)Ensure that previously visited rooms are stored correctly and can be reloaded on reentry  
 
+### Player class
+1. Creation
+      a)Verify that the Player exists in the World after initialization
+      b)Verify that the Player is holding a basic Weapon
+      c)Verify that the Player moves when given Input
+
+2. Actions
+      a)Check that the Player is able to use their Weapon
+      b)Verify that Player hunger is not increasing when stationary
+      c)Verify that Player hunger does not increase when moving perpendicular to an immovable object
+      d)Verify that Player takes damage from Enemy entities
+
+3. Experience
+      a)Verify that the Player gains XP when an Enemy entity is killed
+      b)Verify that the Player's experience (XP) is reset when leveled up (and not less than 0)
+      c)Verify that "surplus" XP is not "lost" when leveled up
+
+4. Level up!
+      a)Verify that the Player increases level according to algorithm
+      b)Verify that the Player's statistics (stats, e.g. luck and max health) are increased 
+
+4. Post-mortem
+      a)Verify that the Player object dies when health is 0
+      b)Verify that the Player object dies when hunger is maxed out (e.g. no energy left)
+
 ### Enemies
 1. Random Enemy Creation  
       a)For each enemy class randomize its movement and attack and make sure nothing is null.  
