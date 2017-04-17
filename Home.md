@@ -2,7 +2,7 @@
 
 [![PlayScreen.png](https://s26.postimg.org/u6l5vznxl/Play_Screen.png)](https://postimg.org/image/h2fljavvp/)
 
-## Final Project ¯\/_(ツ)_/¯ 
+## Final Project ¯\\_(ツ)_/¯ 
 
 https://www.youtube.com/watch?v=xmrjbLgcczk
 
